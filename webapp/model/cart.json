@@ -1,0 +1,31 @@
+{
+  "CartItems": [
+    {
+      "Product": "P1001",
+      "Productdescription": "Blue Cotton Shirt - Size M",
+      "Quantity": 2,
+      "Stock": "✅ Available",
+      "ETA": "2025-08-20",
+      "Price": "1200 INR",
+      "Currency" : "INR"
+    },
+    {
+      "Product": "P1002",
+      "Productdescription": "Black Formal Trousers - Size 32",
+      "Quantity": 1,
+      "Stock": "⚠️ Limited",
+      "ETA": "2025-08-22",
+      "Currency" : "INR",
+      "Price": "1800 INR"
+    },
+    {
+      "Product": "P1003",
+      "Productdescription": "White Sneakers - Size 9",
+      "Quantity": 3,
+      "Stock": "❌ Not Available",
+      "ETA": "2025-09-01",
+      "Currency" : "INR",
+      "Price": "2500 INR"
+    }
+  ]
+}

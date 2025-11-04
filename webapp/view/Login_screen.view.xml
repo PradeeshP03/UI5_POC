@@ -1,0 +1,180 @@
+<mvc:View xmlns:cards="sap.f.cards" controllerName="demo.ladera.login.controller.Login_screen"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+  <Page
+    id="page"
+    class="loginPage"
+    showHeader="false"
+>
+    <HBox
+        justifyContent="Center"
+        alignItems="Center"
+        width="100%"
+        height="100%"
+    >
+
+
+        <HBox
+        class="brandBox"
+        alignItems="Center"
+        justifyContent="Center">
+        <Image
+            src="https://st4.depositphotos.com/16030310/25189/v/450/depositphotos_251895098-stock-illustration-vector-illustration-golden-letters.jpg"
+            width="60px"
+        />
+    
+
+        <Text text="LT Fashion Hub" class="brandName" />
+ 
+
+    </HBox>
+        <VBox 
+            id="loginContainer" 
+            visible="true"
+            class="rightPanel"
+            alignItems="Start"
+            justifyContent="Center"
+            width="30%"
+        >
+
+            <Text
+                text="Walk-In"
+                class="Logon"
+            />
+
+            <Label  text="Name / Email" class="boldlabel" />
+
+            <Input
+                id="username"
+                placeholder="Enter Name / Email"
+                width="150%"
+            />
+
+            <Label text="Password" class="boldlabel" />
+
+            <Input
+                id="password"
+                type="Password"
+                placeholder="Enter Password"
+                width="150%"
+            />
+
+            <CheckBox text="Remember me" />
+
+                       <Link
+                text="New User"
+                class="forgotLink"
+                press="onNewUser"
+            />
+
+            <Button
+                text="Log On"
+                type="Emphasized"
+                press="onLoginPress"
+                class="loginButton"
+            />
+
+            <Link
+                text="Forgot password?"
+                class="forgotLink"
+                press="onForgotPassword"
+            />
+        </VBox>
+<VBox
+    id="newuser"
+    visible="true"
+    class="rightPanel"
+    alignItems="Start"
+    justifyContent="Center"
+    width="25%"
+>
+    <!-- <cards:Header title="Create User"  class="create"></cards:Header> -->
+    <Label
+        text="Name"
+        required="true"
+    />
+    <Input
+        id="Name1"
+        width="150%"
+    />
+    <Label
+        text="Gender"
+        required="true"
+    />
+    <Select
+        id="genderSelect1"
+        forceSelection="false"
+    >
+        <items>
+            <core:Item
+                key="M"
+                text="Male"
+            />
+            <core:Item
+                key="F"
+                text="Female"
+            />
+            <core:Item
+                key="O"
+                text="Others"
+            />
+        </items>
+    </Select>
+    <Label
+        text="Mail ID"
+        required="true"
+    />
+    <Input
+        id="mailid1"
+        width="150%"
+    />
+    <Label
+        text="Password"
+        required="true"
+    />
+    <Input
+        type="Password"
+        width="150%"
+        id="passwordnew1"
+    />
+    <Label
+        text="Confirm Password"
+        required="true"
+    />
+    <Input
+        id="confirmpass1"
+        width="150%"
+    />
+    <Label text="Phone1" />
+    <Input
+        id="phone1"
+        width="150%"
+    />
+    <HBox
+        justifyContent="SpaceBetween"
+        width="75%"
+    >
+        <Button
+            text="Create"
+            width="250%"
+            type="Emphasized"
+            class="loginButton"
+            press="onCreateUser"
+        />
+
+        <Button
+            text="Cancel"
+            width="250%"
+            type="Emphasized"
+            class="loginButton"
+            press="onCancel"
+        />
+    </HBox>
+</VBox>
+
+    </HBox>
+</Page>
+
+</mvc:View>

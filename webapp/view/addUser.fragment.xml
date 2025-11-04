@@ -1,0 +1,32 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core" xmlns:f="sap.ui.layout.form" xmlns:l="sap.ui.layout">
+<Dialog title="Create User" titleAlignment="Center" resizable="true" draggable="true" >
+    <f:SimpleForm>
+        <f:content>
+            <Label text="Name" required="true"/>
+            <Input id="Name"/>
+             <Label text="Gender" required="true"/>
+                             <Select id="genderSelect" forceSelection="false">
+                    <items>
+                        <core:Item key="M" text="Male"/>
+                        <core:Item key="F" text="Female"/>
+                        <core:Item key="O" text="Others"/>
+                    </items>
+                </Select>
+            <Label text="Mail ID" required="true"/>
+            <Input id="mailid"/>
+            <Label text="Password" required="true"/>
+            <Input type="Password"  id="passwordnew"/>
+            <Label text="Confirm Password" required="true"/>
+            <Input  id="confirmpass"/>
+            <Label text="Phone"/>
+            <Input id="phone"/>
+        </f:content>
+    </f:SimpleForm>
+    <beginButton>
+        <Button text="Create" press="onCreateUser"/>
+    </beginButton>
+    <endButton>
+    <Button text="Cancel" press="onCancel"/>
+    </endButton>
+</Dialog>
+</core:FragmentDefinition>

@@ -1,0 +1,177 @@
+{
+  "_version": "1.65.0",
+  "sap.app": {
+    "id": "demo.ladera.login",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.18.4",
+      "toolsId": "8e90ec25-188c-4744-81d5-5c0ea7d241f3"
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": false,
+    "dependencies": {
+      "minUI5Version": "1.138.1",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {},
+        "sap.ui.comp": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "demo.ladera.login.i18n.i18n"
+        }
+      },
+      "credentials":{
+        "type" : "sap.ui.model.json.JSONModel",
+        "uri": "model/credentials.json"
+      },
+      "cart":{
+        "type" : "sap.ui.model.json.JSONModel",
+        "uri": "model/cart.json"
+      },
+      "tree":{
+        "type" : "sap.ui.model.json.JSONModel",
+        "uri": "model/tree.json"
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "navid",
+        "bypassed": {
+          "target" : "RouteLogin_screen"
+        },
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "demo.ladera.login.view",
+        "async": true,
+        "viewPath": "demo.ladera.login.view"
+      },
+      "routes": [
+        {
+          "name": "RouteLogin_screen",
+          "pattern": ":?query:",
+          "target": [
+            "TargetLogin_screen"
+          ]
+        },
+        {
+          "name" : "welcomepage",
+          "pattern": "welcomepage",
+          "target" :[
+            "SecondView"
+          ]
+        },
+        {
+          "name" : "catalogueMenu",
+          "pattern": "catalogueMenu",
+          "target" :[
+            "ThirdView"
+          ]
+        },
+           {
+          "name" : "mensWear",
+          "pattern": "mensWear",
+          "target" :[
+            "Fourthview"
+          ]
+        },
+           {
+          "name" : "Cart",
+          "pattern": "Cart",
+          "target" :[
+            "Fifthview"
+          ]
+        },
+           {
+          "name" : "reviewCart",
+          "pattern": "reviewCart",
+          "target" :[
+            "Sixthview"
+          ]
+        },
+           {
+          "name" : "heirarchy",
+          "pattern": "heirarchy",
+          "target" :[
+            "Seventhview"
+          ]
+        }
+      ],
+      "targets": {
+        "TargetLogin_screen": {
+          "id": "Login_screen",
+          "name": "Login_screen"
+        },
+        "SecondView" : {
+          "id": "Homepage",
+          "name" : "welcomepage"
+        },
+         "ThirdView" : {
+          "id": "CatalogueMenuId",
+          "name" : "catalogueMenu"
+        },
+         "Fourthview" : {
+          "id": "mensWearId",
+          "name" : "mensWear"
+        }
+        ,
+         "Sixthview" : {
+          "id": "ReviewCartId",
+          "name" : "reviewCart"
+        },
+         "Seventhview" : {
+          "id": "heirarchyID",
+          "name" : "heirarchy"
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "demo.ladera.login.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  }
+}

@@ -1,0 +1,30 @@
+<mvc:View xmlns:cards="sap.f.cards" controllerName="demo.ladera.login.controller.heirarchy"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    	xmlns:l="sap.ui.layout"
+        xmlns:table="sap.ui.table">
+
+  <Page id = "heirarchyID" showHeader="false" >
+
+<Toolbar>
+        <Button text="Back" icon="sap-icon://nav-back" press="onnavback"/>
+    </Toolbar>
+
+<Tree id="Tree" items="{path: '/catalog/clothing'}" >
+		<CustomTreeItem>
+			<FlexBox alignItems="Start" width="100%">
+				<items>
+					<Button icon="sap-icon://camera" press="handleButtonPress" class="sapUiSmallMarginEnd" />
+					<Input editable="false" value="{name}">
+						<layoutData>
+							<FlexItemData growFactor="1" />
+						</layoutData>
+					</Input>
+				</items>
+			</FlexBox>
+		</CustomTreeItem>
+	</Tree>
+</Page>
+
+</mvc:View>

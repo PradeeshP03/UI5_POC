@@ -1,0 +1,190 @@
+<mvc:View xmlns:filterbar="sap.ui.comp.filterbar" controllerName="demo.ladera.login.controller.mensWear"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+    <Page id="mensWearId" showHeader="false"  >
+    <Toolbar > 
+<content>
+         <Button text = "Back" icon="sap-icon://nav-back" press="onLogoutPress"/> 
+                     <Title text="Men's Wear"/> 
+<ToolbarSpacer/> 
+<Text text="Dress Category"  />
+ <Select id="categorySelect"  class="wideSelect"  forceSelection="true">
+                    <items>
+                        <core:Item key="S" text="Shirts"/>
+                        <core:Item key="P" text="Pants"/>
+                        <core:Item key="O" text="Shoes"/>
+                        <core:Item key="A" text="Trousers"/>
+                        <core:Item key="T" text="T-Shirts"/>
+                        <core:Item key="E" text="Eye-Wears"/>
+                        <core:Item key="Z" text="Others"/>
+                    </items>
+                </Select>  
+                        <Text text="Enable Prices:"/> 
+                            <Switch 
+        state="true" 
+        change=".onSwitchChange" 
+        customTextOn="ON" 
+        customTextOff="OFF" />    
+    
+        <Button icon="sap-icon://cart" text="Dress Cart" press="onBillCart"></Button>
+                      </content>
+</Toolbar>
+
+<VBox class="divider"></VBox>
+<HBox width="100%">
+    <VBox class="categoryList" width="20%">
+        <List id="categoryList" headerText="Filters"  mode="MultiSelect" 
+    includeItemInSelection="true">
+            <items>
+                <StandardListItem class="categoryList1" title="Shirts" />
+                <StandardListItem class="categoryList1" title="Pants" />
+                <StandardListItem class="categoryList1" title="Shoes" />
+                <StandardListItem class="categoryList1" title="Trousers" />
+                <StandardListItem class="categoryList1" title="T-Shirts" />
+                <StandardListItem class="categoryList1" title="Jacket" />
+                <StandardListItem class="categoryList1" title="Vests-Breifs" />
+                <StandardListItem class="categoryList1" title="Eye-Wears" />
+                <StandardListItem class="categoryList1" title="Others" />
+            </items>
+        </List>
+                <List id="categoryList1" headerText="Quantity"  >
+            <InputListItem  >
+             <StepInput 
+            id="quantityInput1"
+            min="1" 
+            max="100" 
+            value="1"
+            step="1"
+            width="100%"/>
+            </InputListItem>
+            </List>
+              <List id="price1" headerText="Price"  >
+            <InputListItem  >
+             	<Slider value="50" width="100%"
+				min="100" max="10000"
+				showAdvancedTooltip="true"
+				showHandleTooltip="false"
+				class="sapUiMediumMarginBottom" />
+            </InputListItem>
+            </List>
+    </VBox>
+
+    <VBox width="100%" class="productArea">
+
+        <HBox wrap="Wrap" >
+        
+            <ScrollContainer
+        vertical="true"
+        horizontal="false"
+        width="100%"
+        height="100%"
+        focusable="true"
+        class="rightPane">
+         <FlexBox
+                wrap="Wrap"
+                alignItems="Start"
+                justifyContent="Center">
+                
+                <GenericTile
+                 frameType="OneByOne"
+                    class="sapUiTinyMargin"
+                    backgroundImage="https://images.fashiontiy.com/products/T103D2F349/product_3.jpg?x-oss-process=image/interlace,1/format,webp"
+                    header="Shirts"
+                    press="onTilePressShirt">
+                </GenericTile>
+
+                <GenericTile
+                frameType="OneByOne"
+                    class="sapUiTinyMargin"
+                    backgroundImage="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ4It1lYCtxrSOZmHSwwBZjKhPjZvMHcca7hK8WshEjs0KvRXlKOXhOX_hDu4eXtf9w7wTfa5GU_LE0lck0yEa2v1HBJS22LfJSU_RtKu9scA8SZK-RoUQfzA"
+                    header="Pants"
+                    press="onTilePressPant">
+                </GenericTile>
+
+                <GenericTile
+                frameType="OneByOne"
+                backgroundImage="https://rukminim2.flixcart.com/image/704/844/xif0q/shoe/x/v/d/-original-imahfxtg7wbbqwfj.jpeg?q=90"
+                    class="sapUiTinyMargin"
+                    header="Shoes"
+                    press="onTilePressShoes">
+                </GenericTile>
+               
+                 <GenericTile
+                frameType="OneByOne"
+                backgroundImage="https://images.meesho.com/images/products/323418007/0hoib_512.webp?width=512"
+                    class="sapUiTinyMargin"
+                    header="Trousers"
+                    press="onTilePressTrousers">
+                </GenericTile>
+                  <GenericTile
+                frameType="OneByOne"
+                backgroundImage="https://m.media-amazon.com/images/I/510OaR5S3VL.jpg"
+                    class="sapUiTinyMargin"
+                    header="T-Shirts"
+                    press="onTilePressTshirts">
+                </GenericTile>
+                  <GenericTile
+                frameType="OneByOne"
+                backgroundImage="https://img.tatacliq.com/images/i19//437Wx649H/MP000000023229973_437Wx649H_202408080246343.jpeg"
+                    class="sapUiTinyMargin"
+                    header="Eye-Wear"
+                    press="onTilePressEye">
+                </GenericTile>
+                  <GenericTile
+                frameType="OneByOne"
+                backgroundImage="https://rukminim2.flixcart.com/image/704/844/xif0q/vest/2/l/w/-original-imagz6efk5ytr6r4.jpeg?q=90"
+                    class="sapUiTinyMargin"
+                    header="Vests"
+                    press="onTilePressVests">
+                </GenericTile>
+                <GenericTile
+                frameType="OneByOne"
+                backgroundImage="https://images-static.nykaa.com/media/catalog/product/5/e/5ee1590HSJKT127_1.jpg?tr=w-500"
+                    class="sapUiTinyMargin"
+                    header="Jackets"
+                    press="onTilePressJacket">
+                </GenericTile>
+                <GenericTile
+                frameType="OneByOne"
+                backgroundImage="https://m.media-amazon.com/images/I/61LfgH9SB0L.jpg"
+                    class="sapUiTinyMargin"
+                    header="Accessories"
+                    press="onTilePressAcess">
+                </GenericTile>
+                <GenericTile
+                frameType="OneByOne"
+                backgroundImage="data:image/png;base64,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"
+                    class="sapUiTinyMargin"
+                    header="Trimmer"
+                    press="onTilePressOthers">
+                </GenericTile>
+                  <GenericTile
+                frameType="OneByOne"
+                backgroundImage="https://img.freepik.com/free-photo/elegant-watch-with-silver-golden-chain-isolated_181624-27080.jpg"
+                    class="sapUiTinyMargin"
+                    header="Watches"
+                    press="onTilePressOthers">
+                </GenericTile>
+                    <GenericTile
+                frameType="OneByOne"
+                backgroundImage="https://img.freepik.com/free-vector/backpack-realistic-illustration_1284-66003.jpg"
+                    class="sapUiTinyMargin"
+                    header="Bags"
+                    press="onTilePressOthers">
+                </GenericTile>
+                    <GenericTile
+                frameType="OneByOne"
+                backgroundImage="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4CDJa9JZsgv8kM6d4IlYI-LRiZ302ajYTNg"
+                    class="sapUiTinyMargin"
+                    header="Others"
+                    press="onTilePressOthers">
+                </GenericTile>
+            </FlexBox>
+            </ScrollContainer>
+        </HBox>
+    </VBox>
+</HBox>
+
+    </Page>
+</mvc:View>

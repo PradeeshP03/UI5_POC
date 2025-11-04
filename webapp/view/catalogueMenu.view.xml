@@ -1,0 +1,59 @@
+<mvc:View controllerName="demo.ladera.login.controller.catalogueMenu"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+    <Page id="CatalogueMenuId" showHeader="false">
+<Toolbar > 
+<content>
+ <Button text = "Back" icon="sap-icon://nav-back" press="onLogoutPress"/> 
+                     <Title text="Categories"/>   
+                      <ToolbarSpacer/> 
+                        <Text text="Enable Prices:"/> 
+                            <Switch 
+        state="true" 
+        change="onSwitchChange" 
+        customTextOn="ON" 
+        customTextOff="OFF" />    
+                      </content>
+</Toolbar>
+
+        <content>
+        <HBox justifyContent="Center"
+        alignItems="Center"
+        width="100%"
+        height="80%">
+            <FlexBox
+                wrap="Wrap"
+                alignItems="Start"
+                justifyContent="Center">
+                
+                <GenericTile
+                 frameType="TwoByOne"
+                    class="sapUiTinyMargin"
+                    backgroundImage="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTN57hss_aAyEI1NGRZtPfEIqqgtSTmtM-01xBCS0Fz64mKZ8EO35WeJT7UDyKwvCUgEm6YwDQOjerKW0TUofgkj08XOZ0N5sgSe4ySAU_IPVSzzaUzUlkY"
+                    header="Men's Wear"
+                    press="onTilePressMen">
+                </GenericTile>
+
+                <GenericTile
+                frameType="TwoByOne"
+                    class="sapUiTinyMargin"
+                    backgroundImage="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTO9SwKxvnjTv6MtqFIvukrTD6Sk9UFAxEBQ"
+                    header="Women's Wear"
+                    press="onTilePressWomen">
+                </GenericTile>
+
+                <GenericTile
+                frameType="TwoByOne"
+                backgroundImage="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP4Cg9As3pk3-4T4x0FlJDqscsSyKSVGYytA"
+                    class="sapUiTinyMargin"
+                    header="Kids"
+                    press="onTilePressKids">
+                </GenericTile>
+
+                
+            </FlexBox>
+            </HBox>
+        </content>
+    </Page>
+</mvc:View>

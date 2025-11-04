@@ -1,0 +1,73 @@
+<Dialog xmlns="sap.m"
+    title="Add To Cart"
+     contentWidth="700px"
+    contentHeight="400px"
+    class="sapUiContentPadding">
+
+
+    <Text text="Stock Legend |  {= '✅ Available   ⚠️ Limited   ❌ Not Available' }"/>
+    
+    <HBox width="100%" justifyContent="Center" class="sapUiSmallMarginTop">
+        <Image 
+            src="https://images.fashiontiy.com/products/T103D2F349/product_3.jpg?x-oss-process=image/interlace,1/format,webp" 
+            width="200px" 
+            height="200px"/>
+    </HBox>
+
+    <Text text="Brand Name "></Text>
+    <HBox>
+    <Input
+                id="shirt"
+                type="Password"
+                placeholder="Denim Pattern Shirt"
+                width="350%"
+            />
+    </HBox>
+<HBox class="sapUiSmallMarginTop" width="100%" justifyContent="SpaceBetween">
+    
+    <!-- Quantity with plus/minus -->
+    <VBox width="20%">
+        <Text text="Quantity" class="sapUiTinyMarginBottom"/>
+        <StepInput 
+            id="quantityInput"
+            min="1" 
+            max="100" 
+            value="1"
+            step="1"
+            width="100%"/>
+    </VBox>
+
+    <!-- Stock -->
+    <VBox width="20%">
+        <Text text="Stock" class="sapUiTinyMarginBottom"/>
+        <Input
+            id="stock"
+            placeholder="In Stock"
+            width="100%"/>
+    </VBox>
+
+    <!-- Vendor -->
+    <VBox width="20%">
+        <Text text="Vendor" class="sapUiTinyMarginBottom"/>
+        <Input
+            id="vendor"
+            placeholder="Vendor Name"
+            width="100%"/>
+    </VBox>
+
+    <!-- Price -->
+    <VBox width="20%">
+        <Text text="Price" class="sapUiTinyMarginBottom"/>
+        <Input
+            id="price"
+            placeholder="1000"
+            width="100%"/>
+    </VBox>
+
+</HBox>
+   <buttons>
+        <Button text="Add to Cart" icon="sap-icon://cart" type="Accept" press="onAddToCart"/>
+        <Button text="Contact Vendor" icon="sap-icon://high-priority" type="Emphasized" press="onVendorContact"/>
+        <Button text="Cancel" icon="sap-icon://sys-cancel-2" press="onCancelDialog"/>
+    </buttons>
+</Dialog>

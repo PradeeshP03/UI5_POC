@@ -1,0 +1,55 @@
+<mvc:View controllerName="demo.ladera.login.controller.welcomepage"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+    <Page id="Homepage" showHeader="false" enableScrolling="false" >
+    <Shell id="shell">
+    <App >
+    <Page showHeader="false">
+    <VBox >
+    <Toolbar  height="50px">
+        <MenuButton text="Purchase" icon="sap-icon://inventory" type="Transparent">
+            <Menu>
+                <MenuItem text="Create Purchase Order" icon="sap-icon://customer" press="OnPurchase"/>
+                <MenuItem text="Catalogue" icon="sap-icon://sales-order" press="onCataloguePress"/>
+                <MenuItem text="Heirarchy Menu" icon="sap-icon://tree" press="onHeirarchyPress"/>
+                <MenuItem text="Logout" icon="sap-icon://log" press="onLogoutPress"/>
+            </Menu>
+    </MenuButton>
+
+            <MenuButton text="Finance" icon="sap-icon://currency" type="Transparent">
+            <Menu>
+                <MenuItem text="Create Purchase Order" icon="sap-icon://customer" press="OnPurchase"/>
+                <MenuItem text="Orders" icon="sap-icon://sales-order" press="onOrdersPress"/>
+                <MenuItem text="Settings" icon="sap-icon://action-settings" press="onSettingsPress"/>
+                <MenuItem text="Logout" icon="sap-icon://log" press="onLogoutPress"/>
+            </Menu>
+    </MenuButton>
+                <MenuButton text="Service" icon="sap-icon://settings" type="Transparent">
+            <Menu>
+                <MenuItem text="Create Purchase Order" icon="sap-icon://customer" press="OnPurchase"/>
+                <MenuItem text="Orders" icon="sap-icon://sales-order" press="onOrdersPress"/>
+                <MenuItem text="Settings" icon="sap-icon://action-settings" press="onSettingsPress"/>
+                <MenuItem text="Logout" icon="sap-icon://log" press="onLogoutPress"/>
+            </Menu>
+    </MenuButton>
+<ToolbarSpacer ></ToolbarSpacer>
+<Button text="Log Out" icon="sap-icon://log" press="onLogoutPress"></Button>
+    </Toolbar>
+        <Carousel id="mainCarousel" height="500px" loop="true" pageIndicatorPlacement="Bottom" activePage ="1">
+            <Image src="https://images.pexels.com/photos/1134188/pexels-photo-1134188.jpeg" width="100%" />
+            <Image src="https://images.pexels.com/photos/325876/pexels-photo-325876.jpeg"  width="100%" />
+            <Image src="https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg?cs=srgb.jpg" width="100%" />
+            <Image src="https://images.pexels.com/photos/8198956/pexels-photo-8198956.jpeg" width="100%" />
+            <Image src="https://images.pexels.com/photos/988914/pexels-photo-988914.jpeg" width="100%" />
+            <Image src="https://i.gzn.jp/img/2015/07/13/100-years-mens-fashion/00-top.jpg" width="100%" />
+            <Image src="https://w0.peakpx.com/wallpaper/163/552/HD-wallpaper-pedro-perestrello-male-model-black-stairs-man-fashion.jpg" width="100%" />
+            <Image src="https://images.pexels.com/photos/31890046/pexels-photo-31890046.jpeg" width="100%" />
+    </Carousel> 
+    </VBox>
+    </Page> 
+    </App>
+    </Shell>
+    </Page>
+</mvc:View>

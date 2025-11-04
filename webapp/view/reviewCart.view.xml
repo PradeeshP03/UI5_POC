@@ -1,0 +1,84 @@
+<mvc:View
+    controllerName="demo.ladera.login.controller.reviewCart"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:table="sap.ui.table"
+    xmlns:smartTable="sap.ui.comp.smarttable"
+    xmlns:smartFilterBar="sap.ui.comp.smartfilterbar">
+    <Page id="ReviewCartId"  showHeader="false">
+            
+        <Toolbar > 
+<content>
+         <Button text = "Back" icon="sap-icon://nav-back" press="onLogoutPress"/> 
+                     <Title text="Review Cart"/>   
+                      <ToolbarSpacer/>    
+</content>
+</Toolbar>
+
+<HBox class="sapUiSmallMarginTop" width="100%" justifyContent="SpaceBetween">
+<HBox justifyContent="SpaceBetween" width="60%" class="sapUiSmallMargin">
+    <Text text="Currency: INR " class="sapUiSmallMarginEnd"/>
+    <ObjectStatus text="{cartSummary>/CartSummary/CreditLimit/value}" 
+                  state="{cartSummary>/CartSummary/CreditLimit/state}" 
+                  title="Credit Limit"/>
+    <ObjectStatus text="{cartSummary>/CartSummary/BalanceCredit/value}" 
+                  state="{cartSummary>/CartSummary/BalanceCredit/state}" 
+                  title="Balance Credit"/>
+    <ObjectStatus text="{cartSummary>/CartSummary/AmountExclTax/value}" 
+                  state="{cartSummary>/CartSummary/AmountExclTax/state}" 
+                  title="Amount Excl Tax"/>
+    <ObjectStatus text="{cartSummary>/CartSummary/AmountInclTax/value}" 
+                  state="{cartSummary>/CartSummary/AmountInclTax/state}" 
+                  title="Amount Incl Tax"/>
+</HBox>
+    <HBox>
+    <Button text="Download" icon="sap-icon://download" press="onDownload"></Button>
+    </HBox>
+</HBox>
+        <Table id="CartTable"  items="{cart>/CartItems}"  >
+            <columns>
+                <Column width="10rem">
+                    <Text text="Product"/>
+                </Column>
+                <Column>
+                    <Text text="Product Description"/>
+                </Column>
+                <Column>
+                    <Text text="Quantity"/>
+                </Column>
+                <Column>
+                    <Text text="In Stock"/>
+                </Column>
+                <Column>
+                    <Text text="Price"/>
+                </Column>
+                <Column>
+                    <Text text="Action"/>
+                </Column>
+            </columns>
+
+            <items>
+                <ColumnListItem >
+                    <cells>
+                        <Text text="{cart>Product}"/>
+                        <Text text="{cart>Productdescription}"/>
+                        <Text text="{cart>Quantity}"/>
+                        <Text text="{cart>Stock}"/>
+                        <Text text="{cart>Price}"/>
+                    <Button  icon="sap-icon://delete" press="onDelete"/>
+                    </cells>
+                </ColumnListItem>
+            </items>
+        </Table>
+
+        <footer>
+            <Bar>
+                <contentRight>
+                    <Button text="Place Order" type="Emphasized" press="onOrder"/>
+                </contentRight>
+            </Bar>
+        </footer>
+</Page>
+
+</mvc:View>

@@ -1,0 +1,19 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core" xmlns:f="sap.ui.layout.form" xmlns:l="sap.ui.layout">
+<Dialog title=" ✅ Success"      contentWidth="400px"
+    contentHeight="80px" >
+
+<HBox class="sapUiSmallMarginTop" width="100%" justifyContent="Center" >
+<Text text=" Purchase Order Number XXXXX345 created Successfully"></Text>
+</HBox>
+<HBox class="sapUiSmallMarginTop" width="100%" justifyContent="Center" >
+<Text textAlign="Center" text="  XXXXX789 Sales Order created Successfully"></Text>
+</HBox>
+
+    <beginButton>
+        <Button text="Home" icon="sap-icon://home" press="onHomePress"/>
+    </beginButton>
+    <endButton>
+    <Button text="Create New" press="onCreateNew"/>
+    </endButton>
+</Dialog>
+</core:FragmentDefinition>

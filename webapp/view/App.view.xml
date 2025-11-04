@@ -1,0 +1,45 @@
+<mvc:View controllerName="demo.ladera.login.controller.App"
+    displayBlock="true"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <App id="app">
+    <Page showHeader="false">
+    <Bar class = "bar" design="Header" id="barid">
+<contentLeft> 
+<Image 
+class="image1" 
+src="https://st4.depositphotos.com/16030310/25189/v/450/depositphotos_251895098-stock-illustration-vector-illustration-golden-letters.jpg" 
+width="80px" 
+height="47px" /> 
+</contentLeft>
+<contentLeft> 
+ <Title 
+ text="The Wardrobe" 
+level="H4" 
+class="HomeText" /> 
+</contentLeft>
+<contentRight>
+<Button 
+icon="sap-icon://question-mark"
+tooltip = "Help"
+type="Transparent"
+press="onHelpPress"
+class = "transparentButton"></Button>
+<Button
+ icon="sap-icon://headset" 
+ tooltip="Support"
+  type="Transparent"
+   press="onSupportPress" 
+   class="transparentButton" />
+
+   <Avatar displaySize="XS"
+    initials="Admin" 
+    tooltip="Account"
+    press="onAvatarPress"></Avatar>
+</contentRight>
+    </Bar>
+
+    <NavContainer id="navid"></NavContainer>
+    </Page>
+    </App>
+</mvc:View>
